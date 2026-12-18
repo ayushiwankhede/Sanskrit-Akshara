@@ -1,0 +1,6 @@
+{
+    "test_accuracy": 0.9909432672590567,
+    "test_images": 5852,
+    "test_classes": 20,
+    "model_classes": 46
+}
